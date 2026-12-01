@@ -1,6 +1,6 @@
 {
-  "run_date": "2026-11-29",
-  "finished_utc": "2026-11-29T21:35:03Z",
+  "run_date": "2026-12-01",
+  "finished_utc": "2026-12-01T01:35:30Z",
   "event": "schedule",
   "mode": null,
   "dry_run": false,
@@ -15,5 +15,5 @@
   "published": null,
   "hf_commit": null,
   "github_api_token": "none (unauthenticated)",
-  "workflow_run": "https://github.com/smearle/puzzlescript-gists/actions/runs/46284803906"
+  "workflow_run": "https://github.com/smearle/puzzlescript-gists/actions/runs/46507700066"
 }
