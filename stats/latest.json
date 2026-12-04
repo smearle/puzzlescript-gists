@@ -1,11 +1,11 @@
 {
-  "run_date": "2026-12-03",
-  "finished_utc": "2026-12-03T09:32:08Z",
+  "run_date": "2026-12-04",
+  "finished_utc": "2026-12-04T21:04:40Z",
   "event": "schedule",
   "mode": null,
   "dry_run": false,
-  "outcome": "failure",
-  "games_before": null,
+  "outcome": "cancelled",
+  "games_before": 38694,
   "games_after": null,
   "new_games": null,
   "dataset_rebuilt": null,
@@ -15,5 +15,5 @@
   "published": null,
   "hf_commit": null,
   "github_api_token": "none (unauthenticated)",
-  "workflow_run": "https://github.com/smearle/puzzlescript-gists/actions/runs/47076880433"
+  "workflow_run": "https://github.com/smearle/puzzlescript-gists/actions/runs/47376533694"
 }
